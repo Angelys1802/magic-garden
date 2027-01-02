@@ -1,4 +1,4 @@
-# Magic Garden
+# Dream Garden
 
 Support and privacy: https://angelys1802.github.io/magic-garden/
 
